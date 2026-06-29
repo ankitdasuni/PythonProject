@@ -1,3 +1,4 @@
 .env
-.rag_Venv
-data
+.rag_Venv/
+data/
+*.pdf
