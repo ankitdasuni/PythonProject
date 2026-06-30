@@ -1,4 +1,12 @@
 .env
+Key
+key.pub
+SSH_key
+SSH_key.pub
 .rag_Venv/
 data/
 *.pdf
+__pycache__/
+*.pyc
+
+
