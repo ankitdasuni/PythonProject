@@ -1,4 +1,4 @@
-from ingestion import Loader,Cleaner
+from ingestion import LoaderFactory,Cleaner
 from langchain_experimental.text_splitter import SemanticChunker
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from dotenv import load_dotenv
@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 path="../data/6.Digital Image Processing.pdf"
-p1 = Loader(path)
+p1 = LoaderFactory.create(path)
 # p1.text()
 clean_text: str = Cleaner(p1).clean_text()
 
